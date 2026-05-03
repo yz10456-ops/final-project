@@ -1,0 +1,157 @@
+@font-face {
+  font-family: "MainFont";
+  src: url("fonts/mainfont.woff2") format("woff2");
+}
+
+body {
+  margin: 0;
+  background-color: #f4f7fb;
+  color: #1f2933;
+  font-family: "MainFont", Arial, sans-serif;
+  line-height: 1.6;
+}
+
+header {
+  background-color: #273449;
+  color: white;
+  padding: 1.5rem;
+}
+
+header h1 {
+  margin: 0 0 1rem 0;
+  font-size: 2rem;
+}
+
+nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+nav a:link,
+nav a:visited {
+  color: white;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+nav a:active {
+  color: #facc15;
+}
+
+main {
+  width: min(100% - 2rem, 70rem);
+  margin: 2rem auto;
+}
+
+.hero,
+.two-column {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  background-color: white;
+  padding: 1.5rem;
+  border-radius: 0.75rem;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+article,
+.content-box {
+  background-color: white;
+  padding: 1.5rem;
+  border-radius: 0.75rem;
+}
+
+h2 {
+  font-size: 1.5rem;
+  color: #273449;
+}
+
+p {
+  font-size: 1rem;
+}
+
+img,
+video {
+  max-width: 100%;
+  height: auto;
+  border-radius: 0.5rem;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+button {
+  background-color: #273449;
+  color: white;
+  border: none;
+  padding: 0.75rem 1rem;
+  margin-top: 1rem;
+  cursor: pointer;
+  border-radius: 0.4rem;
+}
+
+button:hover {
+  background-color: #486581;
+}
+
+form {
+  display: grid;
+  gap: 0.8rem;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 0.7rem;
+  box-sizing: border-box;
+}
+
+footer {
+  background-color: #d9e2ec;
+  text-align: center;
+  padding: 1rem;
+}
+
+.dark-mode {
+  background-color: #111827;
+  color: #f9fafb;
+}
+
+.dark-mode .hero,
+.dark-mode .two-column,
+.dark-mode article,
+.dark-mode .content-box {
+  background-color: #1f2937;
+}
+
+.dark-mode h2 {
+  color: #dbeafe;
+}
+
+@media (min-width: 760px) {
+  nav {
+    flex-direction: row;
+  }
+
+  .hero,
+  .two-column {
+    grid-template-columns: minmax(0, 1.5fr) minmax(16rem, 1fr);
+  }
+
+  .cards {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
